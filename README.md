@@ -7,7 +7,7 @@
 - **안내**: 이 저장소의 인물 이미지와 영상은 모두 AI로 생성한 가상의 모델이며, 실존 인물과 무관합니다.
 - **제외 자료**: 개인 프로필용 맞춤 얼굴 이미지와 사용자의 원본 사진·영상은 포함하지 않았습니다.
 - **블로그**: 아뜰리에 시즌 룩북 — https://atelierseasonlook.blogspot.com/ (글 2편 모두 공개·게시됨)
-- **인스타그램**: `@woomi900` — https://www.instagram.com/woomi900/ (AI 워킹 최종 2벌 룩북 릴스 교체 게시 완료 · AI 레이블 ON)
+- **인스타그램**: `@atelier.season.lookbook` — https://www.instagram.com/atelier.season.lookbook/ (AI 워킹 최종 2벌 룩북 릴스 교체 게시 완료 · AI 레이블 ON · AI로 생성한 프로필 ON)
 - **저장소**: GitHub `woomihyun/atelier-season-lookbook` (공개/PUBLIC)
 
 ## 폴더 구조
@@ -59,7 +59,7 @@ atelier-season-lookbook/
 | `chic_doll_reels_lookbook.mp4` | 6초 AI 룩북 릴스 (720×1280, 오트밀 니트 셋업 컷 기반, 사운드 포함) |
 | `final_insta_reel_lookbook.mp4` | 멀티 착장 릴스 (1080×1920, 약 13.8초) — 클로즈업 인트로 + 룩북 3벌 + 6초 AI 영상 |
 | `reel_myoya_two_looks.mp4` | 확정 2벌 릴스 (1080×1920, 약 9.2초) — 블랙 롱코트 · 레드 팬츠 룩 + 카멜 롱코트 · 머플러 매듭 룩 |
-| `reel_final_two_looks_ai_walk.mp4` | **AI 워킹 최종 2벌 룩북 릴스** (1080×1920, 약 9.6초, 배경음악 포함) — LOOK 01 · LOOK 02 AI 워킹 클립을 페이드로 이어 붙인 최종 완성본 · 인스타 `@woomi900` 교체 게시 완료 (AI 레이블 ON) |
+| `reel_final_two_looks_ai_walk.mp4` | **AI 워킹 최종 2벌 룩북 릴스** (1080×1920, 약 9.6초, 배경음악 포함) — LOOK 01 · LOOK 02 AI 워킹 클립을 페이드로 이어 붙인 최종 완성본 · 인스타 `@atelier.season.lookbook` 교체 게시 완료 (AI 레이블 ON) |
 
 #### reels/clips — AI 워킹 원본 클립
 
@@ -70,9 +70,12 @@ atelier-season-lookbook/
 
 ### 인스타그램 게시 현황
 
+- **계정**: `@atelier.season.lookbook` — https://www.instagram.com/atelier.season.lookbook/
+- **프로필**: 표시 이름 `아뜰리에 시즌 룩북` · 프로필 사진 `시크 인형형 클로즈업` · 소개글 반영 완료 · AI로 생성한 프로필 ON
+
 | 계정 | 게시물 | 상태 |
 | --- | --- | --- |
-| `@woomi900` | AI 워킹 최종 2벌 룩북 릴스 (`reel_final_two_looks_ai_walk.mp4`) | 교체 게시 완료 · AI 레이블 ON |
+| `@atelier.season.lookbook` | AI 워킹 최종 2벌 룩북 릴스 (`reel_final_two_looks_ai_walk.mp4`) | 교체 게시 완료 · AI 레이블 ON |
 
 ### blog — 구글 블로거
 
